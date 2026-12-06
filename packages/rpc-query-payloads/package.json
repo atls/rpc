@@ -1,6 +1,11 @@
 {
   "name": "@atls/rpc-query-payloads",
   "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/rpc.git",
+    "directory": "packages/rpc-query-payloads"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
